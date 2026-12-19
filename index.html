@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <title>Block Blast</title>
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; background: #000000; color: #fff; font-family: system-ui, sans-serif; overflow: hidden; }
+    iframe { width: 100%; height: 100%; border: none; }
+    a { color: #60a5fa; }
+  </style>
+</head>
+<body>
+  <div>Opening Block Blast... <a href="https://chetandp832-create.github.io/block-blast-app/">Tap here if not redirected</a></div><script>window.location.replace("https://chetandp832-create.github.io/block-blast-app/");</script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+  </script>
+</body>
+</html>
